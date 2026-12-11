@@ -76,6 +76,18 @@
         "added eaglercraft (26.2)",
         "added bug report and requests forms"
       ]
-    }
+    },
+    {
+      "version": "2.4",
+      "type": "Expansion",
+      "changes": [
+        "-added 5 games",
+        "-added 2 categories",
+        "  -Games that might crash WebGL (4 games)",
+        "  -Debug (1 debug tool)",
+        "-Modified",
+        "  -Extra games (added 1 game)"
+      ]	
+    },
   ]
 }
