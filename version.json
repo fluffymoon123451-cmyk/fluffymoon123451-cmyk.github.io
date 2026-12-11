@@ -1,5 +1,5 @@
 {
-  "latestVersion": "2.3",
+  "latestVersion": "2.4.2",
   "releases": [
     {
       "version": "1.1",
@@ -89,5 +89,15 @@
         "  -Extra games (added 1 game)"
       ]	
     },
+    {
+      "version": "2.4.2",
+      "type": "Expansion",
+      "changes": [
+        "-potentially fixed fnaf 3 bug",
+        "-added bloodmoney 1",
+        "-added a new cookie clicker mod",
+        "-added Deltarune (optimized for Chromebooks)"
+      ]
+    }
   ]
 }
