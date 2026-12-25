@@ -1,5 +1,5 @@
 {
-  "latestVersion": "2.4.2",
+  "latestVersion": "2.4.3",
   "releases": [
     {
       "version": "1.1",
@@ -96,6 +96,13 @@
         "-potentially fixed fnaf 3 bug",
         "-added bloodmoney 1",
         "-added a new cookie clicker mod"
+      ]
+    },
+    {
+      "version": "2.4.3",
+      "type": "QoL update",
+      "changes": [
+        "-added roadmap"
       ]
     }
   ]
